@@ -13,6 +13,7 @@
     <a href="https://flow.horustek.pro/status.html"><img src="https://img.shields.io/badge/Status-live%20page-brightgreen?style=for-the-badge" alt="Status"></a>
     <img src="https://img.shields.io/badge/Python-3.12+-blue?style=for-the-badge&logo=python" alt="Python">
     <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License">
+    <a href="https://www.tensorblock.co/mcp/servers/github-horustechltd-horus-flow-mcp-663e9011"><img src="https://mcp-index.tensorblock.co/v1/servers/github-horustechltd-horus-flow-mcp-663e9011/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
   </p>
 
   <p>
